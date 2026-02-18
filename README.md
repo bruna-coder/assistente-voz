@@ -1,3 +1,3 @@
-#Assistente de voz mulyi-idiomas com Whisper e ChatGPT
+#Assistente de voz multi-idiomas com Whisper e ChatGPT
 
-Não sei se funvionou, não tenho microfone
+Não sei se funcionou, não tenho microfone
